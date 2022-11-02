@@ -1,4 +1,4 @@
-# This is my document for practicing Table of Content
+# This is my recipe for making khichadi
 # Table of Contents
 1. [Ingredients of Recipe](#Ingredients-of-recipe)
 2. [Method](#Method)
