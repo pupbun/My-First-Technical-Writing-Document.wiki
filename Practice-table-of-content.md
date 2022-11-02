@@ -2,6 +2,8 @@
 # Table of Contents
 1. [Ingredients of Recipe](#Ingredients-of-recipe)
 2. [Method](#Method)
+3. [Link for Youtube](#Link-for-Youtube)
+
 
 # Ingredients of Recipe 
 |Item no|Description|Quantity|
@@ -14,5 +16,13 @@
 
 # Method
 
-1. Boil for 5 Min
+1. Boil for 20 Mins on simmer/medium heat
 2. cool down and serve
+
+# Link for Youtube
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
