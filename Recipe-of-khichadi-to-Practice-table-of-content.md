@@ -25,7 +25,7 @@
       <a href="<div align="left">
       <a href="<div align="left">
       <!-- <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk"> -->
-      <a href="https://www.youtube.com/watch?v=P4i9jKiJZTk" target="_blank">https://www.youtube.com/watch?v=P4i9jKiJZTk</a>
+      <a href="https://www.youtube.com/watch?v=P4i9jKiJZTk" target="_blank"https://www.youtube.com/watch?v=P4i9jKiJZTk</a>
          <img src="https://github.com/pupbun/My-First-Technical-Writing-Document/blob/main/khichadi.jpg" style="width:100%;">
       </a>
 </div>">
